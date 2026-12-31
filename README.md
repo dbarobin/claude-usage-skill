@@ -1,6 +1,6 @@
 # claude-usage-skill
 
-English | [简体中文](README_cn.md)
+[Install](#install) · [Donate](https://ko-fi.com/robinwen) · [简体中文](README_cn.md)
 
 Check your Claude subscription usage straight from the terminal with `claude usage`. No need to start a session and type `/usage`.
 
@@ -72,6 +72,10 @@ The script reads your existing Claude Code login (macOS Keychain, or `~/.claude/
 - If the token has expired, start `claude` once to refresh it.
 - Several requests in quick succession can return HTTP 429. Wait a while, then retry.
 - The usage endpoint is not a documented public API, so it may change without notice.
+
+## Support
+
+If this saves you a few `/usage` sessions, you can [buy me a coffee on Ko-fi](https://ko-fi.com/robinwen).
 
 ## License
 

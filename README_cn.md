@@ -1,6 +1,6 @@
 # claude-usage-skill
 
-[English](README.md) | 简体中文
+[安装](#安装) · [捐赠](https://ko-fi.com/robinwen) · [English](README.md)
 
 在终端直接运行 `claude usage` 查看 Claude 订阅用量，不用再开启会话执行 `/usage`。
 
@@ -72,6 +72,10 @@ rm -rf ~/.claude/skills/claude-usage
 - 如果 Token 已过期，启动一次 `claude` 即可续期。
 - 短时间内连续查询可能返回 HTTP 429，稍后重试即可。
 - 该用量接口不是公开文档中的 API，可能随时变化。
+
+## 支持
+
+如果它帮你省去了反复开会话查用量的麻烦，欢迎[在 Ko-fi 请我喝杯咖啡](https://ko-fi.com/robinwen)。
 
 ## 许可证
 
