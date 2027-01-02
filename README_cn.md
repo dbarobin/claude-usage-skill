@@ -1,6 +1,6 @@
 # claude-usage-skill
 
-[安装](#安装) · [捐赠](https://ko-fi.com/robinwen) · [English](README.md)
+[安装](#安装) · [赞助](https://github.com/sponsors/dbarobin) · [捐赠](https://ko-fi.com/robinwen) · [English](README.md)
 
 在终端直接运行 `claude usage` 查看 Claude 订阅用量，不用再开启会话执行 `/usage`。
 
@@ -75,7 +75,7 @@ rm -rf ~/.claude/skills/claude-usage
 
 ## 支持
 
-如果它帮你省去了反复开会话查用量的麻烦，欢迎[在 Ko-fi 请我喝杯咖啡](https://ko-fi.com/robinwen)。
+如果它帮你省去了反复开会话查用量的麻烦，欢迎[在 GitHub 上赞助我](https://github.com/sponsors/dbarobin)，或[在 Ko-fi 请我喝杯咖啡](https://ko-fi.com/robinwen)。
 
 ## 许可证
 

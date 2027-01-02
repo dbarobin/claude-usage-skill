@@ -1,6 +1,6 @@
 # claude-usage-skill
 
-[Install](#install) · [Donate](https://ko-fi.com/robinwen) · [简体中文](README_cn.md)
+[Install](#install) · [Sponsor](https://github.com/sponsors/dbarobin) · [Donate](https://ko-fi.com/robinwen) · [简体中文](README_cn.md)
 
 Check your Claude subscription usage straight from the terminal with `claude usage`. No need to start a session and type `/usage`.
 
@@ -75,7 +75,7 @@ The script reads your existing Claude Code login (macOS Keychain, or `~/.claude/
 
 ## Support
 
-If this saves you a few `/usage` sessions, you can [buy me a coffee on Ko-fi](https://ko-fi.com/robinwen).
+If this saves you a few `/usage` sessions, you can [sponsor me on GitHub](https://github.com/sponsors/dbarobin) or [buy me a coffee on Ko-fi](https://ko-fi.com/robinwen).
 
 ## License
 
